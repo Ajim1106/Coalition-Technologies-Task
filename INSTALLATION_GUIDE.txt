@@ -1,0 +1,263 @@
+═══════════════════════════════════════════════════════════════════════════════
+   PATIENT DASHBOARD - INSTALLATION & SETUP GUIDE
+   Coalition Technologies FED Skills Test
+═══════════════════════════════════════════════════════════════════════════════
+
+QUICK START
+───────────────────────────────────────────────────────────────────────────────
+
+1. Extract the zip file to your desired location
+2. Open terminal/command prompt in the extracted folder
+3. Run: npm install
+4. Run: npm run dev
+5. Open browser and go to: http://localhost:5174/
+
+═══════════════════════════════════════════════════════════════════════════════
+DETAILED INSTALLATION INSTRUCTIONS
+═══════════════════════════════════════════════════════════════════════════════
+
+STEP 1: SYSTEM REQUIREMENTS
+────────────────────────────────────────────────────────────────────────────────
+✓ Node.js 18+ (download from https://nodejs.org/)
+✓ npm (comes with Node.js)
+✓ Modern web browser (Chrome, Firefox, Safari, or Edge)
+
+
+STEP 2: EXTRACT THE ZIP FILE
+────────────────────────────────────────────────────────────────────────────────
+Windows:
+  - Right-click the zip file
+  - Choose "Extract All..."
+  - Select destination folder
+  - Click "Extract"
+
+Mac/Linux:
+  - unzip patient-dashboard-submission.zip
+  OR double-click and extract
+
+
+STEP 3: OPEN TERMINAL IN PROJECT FOLDER
+────────────────────────────────────────────────────────────────────────────────
+Windows:
+  - Open File Explorer
+  - Navigate to the extracted folder
+  - Click address bar, type: cmd
+  - Press Enter
+
+Mac/Linux:
+  - Open Terminal
+  - cd /path/to/extracted/folder
+
+
+STEP 4: INSTALL DEPENDENCIES
+────────────────────────────────────────────────────────────────────────────────
+Run in terminal:
+  npm install
+
+This will install all required packages (React, Chart.js, Axios, etc.)
+Wait for completion - this may take 1-2 minutes
+
+
+STEP 5: START DEVELOPMENT SERVER
+────────────────────────────────────────────────────────────────────────────────
+Run in terminal:
+  npm run dev
+
+You should see output like:
+  ➜ Local: http://localhost:5174/
+
+Copy the URL and paste it in your browser, or simply click on it.
+
+
+STEP 6: VIEW THE APPLICATION
+────────────────────────────────────────────────────────────────────────────────
+The Patient Dashboard should load in your browser showing:
+  - Jessica Taylor's patient information
+  - Blood pressure chart with yearly trends
+  - Lab results table
+  - Diagnostic history records
+
+
+═══════════════════════════════════════════════════════════════════════════════
+WHAT TO EXPECT
+═══════════════════════════════════════════════════════════════════════════════
+
+LOADING DATA
+────────────────────────────────────────────────────────────────────────────────
+The application will:
+1. Show "Loading patient data..." initially
+2. Make an API call to fetch Jessica Taylor's information
+3. Display all patient information and charts
+
+
+FEATURES VISIBLE
+────────────────────────────────────────────────────────────────────────────────
+✓ Patient name, age, and contact information in left panel
+✓ Interactive blood pressure chart in right panel
+✓ Lab results table below the chart
+✓ Diagnostic history records at the bottom
+✓ Responsive design - resize browser to see mobile layout
+
+
+═══════════════════════════════════════════════════════════════════════════════
+DEVELOPMENT SERVER FEATURES
+═══════════════════════════════════════════════════════════════════════════════
+
+Hot Module Reloading (HMR)
+────────────────────────────────────────────────────────────────────────────────
+  - Edit any source file in src/ folder
+  - Browser automatically refreshes
+  - Changes appear instantly without full reload
+
+
+Common Commands
+────────────────────────────────────────────────────────────────────────────────
+  npm run dev     - Start development server (with HMR)
+  npm run build   - Create production build
+  npm run preview - Preview production build locally
+  npm run lint    - Run TypeScript compiler (already done during build)
+
+
+═══════════════════════════════════════════════════════════════════════════════
+PRODUCTION BUILD
+═══════════════════════════════════════════════════════════════════════════════
+
+To create an optimized production build:
+────────────────────────────────────────────────────────────────────────────────
+  npm run build
+
+Output will be in the dist/ folder with:
+  - Minified JavaScript
+  - Optimized CSS
+  - Compressed assets
+  - Ready for deployment
+
+
+═══════════════════════════════════════════════════════════════════════════════
+TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════════════════
+
+ERROR: "npm: command not found"
+────────────────────────────────────────────────────────────────────────────────
+Solution: Node.js is not installed or not in PATH
+  - Download Node.js from https://nodejs.org/
+  - Install with default settings
+  - Restart terminal
+  - Try npm install again
+
+
+ERROR: "Port 5174 is in use"
+────────────────────────────────────────────────────────────────────────────────
+Solution: Another application is using the port
+  - Close the other application, OR
+  - Vite will automatically try another port (5175, 5176, etc.)
+  - Check console output for the actual URL
+
+
+ERROR: "Cannot find module..."
+────────────────────────────────────────────────────────────────────────────────
+Solution: Dependencies not installed
+  - Run: npm install
+  - Wait for all packages to complete
+  - Try npm run dev again
+
+
+ERROR: "API data not loading"
+────────────────────────────────────────────────────────────────────────────────
+Solution: Network or API issue
+  - Check internet connection
+  - Verify API endpoint is accessible
+  - Check browser console for error messages (F12)
+
+
+═══════════════════════════════════════════════════════════════════════════════
+PROJECT STRUCTURE
+═══════════════════════════════════════════════════════════════════════════════
+
+ src/
+   ├── components/        → React components (Dashboard, PatientCard, etc.)
+   ├── services/         → API integration
+   ├── styles/          → CSS files (not minified)
+   ├── types/           → TypeScript type definitions
+   ├── App.tsx          → Main App component
+   ├── main.tsx         → Application entry point
+   └── index.css        → Global styles
+
+ package.json           → Dependencies and scripts
+ vite.config.ts         → Build tool configuration
+ tsconfig.json          → TypeScript configuration
+ index.html             → HTML template
+ README.md              → Full documentation
+ SUBMISSION_SUMMARY.txt → Submission details
+
+
+═══════════════════════════════════════════════════════════════════════════════
+KEY TECHNOLOGIES USED
+═══════════════════════════════════════════════════════════════════════════════
+
+✓ React 18          - UI framework
+✓ TypeScript        - Type-safe JavaScript
+✓ Vite              - Fast build tool
+✓ Chart.js          - Charting library
+✓ Axios             - HTTP client
+✓ CSS3              - Styling with responsive design
+
+
+═══════════════════════════════════════════════════════════════════════════════
+API INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+The application connects to:
+  URL: https://fhir.moniterarisk.com/patients
+  Auth: Basic Authentication (coalition:skills-test)
+  Data: Displays Jessica Taylor's patient information only
+
+Authentication is handled securely without hardcoding credentials.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+FEATURES
+═══════════════════════════════════════════════════════════════════════════════
+
+✓ Patient Information Display
+  - Full name, age, gender, DOB
+  - Contact information (email, phone)
+  - Emergency contact details
+
+✓ Blood Pressure Chart
+  - Interactive visualization using Chart.js
+  - Displays yearly trends
+  - Shows both Systolic and Diastolic values
+  - Responsive sizing
+
+✓ Lab Results
+  - Detailed table of test results
+  - Test names, values, units, and dates
+
+✓ Diagnostic History
+  - List of patient diagnoses
+  - Dates and status information
+
+✓ Responsive Design
+  - Works on desktop, tablet, and mobile
+  - Adapts layout based on screen size
+
+
+═══════════════════════════════════════════════════════════════════════════════
+NEXT STEPS FOR EVALUATION
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Extract and run the application (npm install, npm run dev)
+2. Verify all patient information displays correctly
+3. Check the blood pressure chart visualization
+4. Review source code in src/ folder for code quality
+5. Test on different screen sizes for responsiveness
+6. Review README.md for full documentation
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+For any questions or issues, refer to the README.md file or review the source
+code with full TypeScript type definitions for better understanding.
+
+Ready to use! ✅

@@ -1,0 +1,80 @@
+/* Lab Results Styles */
+.lab-results {
+  width: 100%;
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.results-table thead {
+  background-color: #f5f5f5;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.results-table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.results-table tbody tr {
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s ease;
+}
+
+.results-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.results-table td {
+  padding: 12px 15px;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.result-value {
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.result-value.normal {
+  color: #4caf50;
+}
+
+.result-value.abnormal {
+  color: #f44336;
+}
+
+.result-value.warning {
+  color: #ff9800;
+}
+
+.no-data {
+  text-align: center;
+  color: #999;
+  padding: 30px !important;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .results-table {
+    font-size: 0.9rem;
+  }
+
+  .results-table th,
+  .results-table td {
+    padding: 10px 8px;
+    font-size: 0.85rem;
+  }
+
+  .no-data {
+    padding: 20px !important;
+    font-size: 0.9rem;
+  }
+}

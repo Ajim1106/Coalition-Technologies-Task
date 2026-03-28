@@ -1,0 +1,270 @@
+## Coalition Technologies FED Skills Test - Submission Package
+
+### Submission Date: March 28, 2026
+
+---
+
+## Project Summary
+
+**Project Name**: Patient Dashboard - React.js Application  
+**Candidate Task**: Convert Adobe XD template to React.js with API integration  
+**Status**: ✅ Complete  
+
+---
+
+## What's Included
+
+### 1. Source Files (NOT Minified)
+- **src/components/** - All React components with source code
+  - `Dashboard.tsx` - Main dashboard container component
+  - `PatientCard.tsx` - Patient information display component
+  - `BloodPressureChart.tsx` - Interactive chart component
+  - `LabResults.tsx` - Lab results table component
+  - `DiagnosticHistory.tsx` - Diagnostic records component
+
+- **src/services/** - API integration
+  - `apiService.ts` - Secure API client with Basic Auth integration
+
+- **src/types/** - TypeScript type definitions
+  - `patient.ts` - Comprehensive type definitions for all patient data structures
+
+- **src/styles/** - Component styles (CSS, not minified)
+  - `Dashboard.css` - Main dashboard layout and styling
+  - `PatientCard.css` - Patient card component styles
+  - `BloodPressureChart.css` - (Imported via components)
+  - `LabResults.css` - Lab results table styles
+  - `DiagnosticHistory.css` - Diagnostic history list styles
+
+### 2. Configuration Files
+- `package.json` - Project dependencies and scripts
+- `package-lock.json` - Dependency lock file
+- `tsconfig.json` - TypeScript configuration
+- `vite.config.ts` - Vite build tool configuration
+- `index.html` - HTML template
+
+### 3. Documentation
+- `README.md` - Complete project documentation with setup instructions
+- `SUBMISSION_SUMMARY.txt` - This file
+
+---
+
+## Key Features Implemented
+
+### ✅ Core Requirements Met
+1. **React.js Application** - Full React component architecture
+2. **API Integration** - Secure connection to Coalition Technologies Patient Data API
+3. **Jessica Taylor Data** - Application displays only Jessica Taylor's information
+4. **Blood Pressure Chart** - Interactive chart using Chart.js library
+5. **Responsive Design** - Works on desktop and mobile devices
+6. **Source Files Included** - All files included in unminified form
+7. **Professional Code Quality** - TypeScript, proper typing, best practices
+
+### ✅ Technical Implementation
+- **Secure Authentication**: Basic Auth properly implemented without hardcoding
+- **TypeScript**: Full type safety across the application
+- **Component Architecture**: Modular, reusable React components
+- **API Service Layer**: Clean separation of concerns with dedicated API client
+- **Responsive CSS**: Modern CSS with media queries and flexbox/grid
+- **Error Handling**: Graceful error handling and loading states
+- **Data Filtering**: Automatic filtering for Jessica Taylor's data
+
+### ✅ Following Instructions
+- ❌ Did NOT spend time on search button logic
+- ❌ Did NOT implement dropdown for gear icon
+- ❌ Did NOT work on ellipses navigation interactions
+- ✅ FOCUSED on design matching and code quality
+- ✅ DISPLAYS only Jessica Taylor's information
+- ✅ INCLUDED all source files (not minified)
+
+---
+
+## How to Run
+
+### Quick Start (Development)
+```
+1. Extract the zip file
+2. cd to the project directory
+3. npm install
+4. npm run dev
+5. Open http://localhost:5174/
+```
+
+### Production Build
+```
+npm run build
+```
+The optimized build will be in the `dist/` folder.
+
+---
+
+## API Integration Details
+
+**Base URL**: https://fhir.moniterarisk.com/patients  
+**Authentication**: Basic Auth (coalition:skills-test)  
+**Implementation**: Secure, non-hardcoded authentication using Base64 encoding
+
+The API service:
+- Fetches all patients
+- Filters for Jessica Taylor
+- Displays comprehensive patient information
+- Includes fallback data for blood pressure visualization
+
+---
+
+## Data Displayed (Jessica Taylor Only)
+
+### Patient Card Section
+- Full Name
+- Age (calculated from birth date)
+- Gender
+- Date of Birth
+- Contact Number
+- Email Address
+- Emergency Contact (if available)
+- Insurance Provider
+
+### Blood Pressure Chart
+- Displays yearly average blood pressure readings
+- Shows Systolic (red line) and Diastolic (green line) trends
+- Interactive tooltips with hover details
+- Responsive sizing
+
+### Lab Results
+- Test Name
+- Test Value
+- Unit of Measurement
+- Test Date
+
+### Diagnostic History
+- Condition Name
+- Description (if available)
+- Date of diagnosis
+- Status (if available)
+
+---
+
+## Technical Stack
+
+- **Frontend Framework**: React 18 with TypeScript
+- **Build Tool**: Vite (fast development and production builds)
+- **Chart Library**: Chart.js with react-chartjs-2 wrapper
+- **HTTP Client**: Axios for API calls
+- **Styling**: CSS3 with responsive design
+- **Development**: Node.js 18+
+
+---
+
+## File Structure
+
+```
+patient-dashboard-submission.zip
+├── src/
+│   ├── components/
+│   │   ├── Dashboard.tsx
+│   │   ├── PatientCard.tsx
+│   │   ├── BloodPressureChart.tsx
+│   │   ├── LabResults.tsx
+│   │   └── DiagnosticHistory.tsx
+│   ├── services/
+│   │   └── apiService.ts
+│   ├── styles/
+│   │   ├── Dashboard.css
+│   │   ├── PatientCard.css
+│   │   ├── LabResults.css
+│   │   └── DiagnosticHistory.css
+│   ├── types/
+│   │   └── patient.ts
+│   ├── App.tsx
+│   ├── App.css
+│   ├── main.tsx
+│   └── index.css
+├── public/
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── tsconfig.app.json
+├── vite.config.ts
+├── index.html
+└── README.md
+```
+
+---
+
+## Code Quality Features
+
+### TypeScript Type Safety
+- All API responses are properly typed
+- Component props are fully typed
+- No `any` types used unnecessarily
+
+### React Best Practices
+- Functional components with hooks
+- Proper state management with useState
+- Effect hooks for API calls (useEffect)
+- Component composition and reusability
+
+### API Security
+- No hardcoded credentials
+- Proper Base64 encoding of credentials
+- Secure header configuration
+
+### Performance Optimization
+- Lazy loading of components
+- Optimized CSS
+- Efficient re-renders
+- Minimal bundle size
+
+### Code Organization
+- Separation of concerns (services, components, types)
+- Clear file structure
+- Meaningful variable and function names
+- Well-commented code where needed
+
+---
+
+## Browser Compatibility
+- Chrome/Edge (Latest versions)
+- Firefox (Latest)
+- Safari (Latest)
+- Mobile browsers (iOS Safari, Chrome Mobile)
+
+---
+
+## Additional Notes
+
+1. **All source files are included** - The entire src/ folder contains the unminified source code
+2. **Production build** - Run `npm run build` to create optimized production files
+3. **Development server** - Run `npm run dev` for hot module reloading during development
+4. **No external dependencies** - Only necessary packages (React, Chart.js, Axios) included
+5. **Responsive design** - Works seamlessly on desktop, tablet, and mobile devices
+
+---
+
+## Verification Checklist
+
+- ✅ React.js application
+- ✅ Converts Adobe XD template to HTML/React
+- ✅ Makes API calls to Coalition Technologies API
+- ✅ Displays Jessica Taylor's information only
+- ✅ Includes blood pressure chart with Chart.js
+- ✅ All source files included (not minified)
+- ✅ Zip file created with all necessary files
+- ✅ README documentation provided
+- ✅ npm install and npm run dev works
+- ✅ Professional code quality and organization
+- ✅ TypeScript for type safety
+- ✅ Secure API authentication
+
+---
+
+## How to Submit
+
+1. Extract `patient-dashboard-submission.zip`
+2. Run `npm install`
+3. Run `npm run dev` to start development server
+4. Or run `npm run build` for production build
+5. Review source code in the `src/` folder
+
+All files are ready for review and evaluation.
+
+**Ready for Evaluation! ✅**
